@@ -1170,6 +1170,30 @@
       "bytes": 85102
     },
     {
+      "path": "webp/palt-innspill-23-7ec2f2b745-1376w.webp",
+      "sha256": "c6809d0f12c108aed6ad1cf1f54be195f4bcac3c6afed5212004ed5bec293ae3",
+      "format": "WEBP",
+      "width": 1376,
+      "height": 768,
+      "bytes": 162458
+    },
+    {
+      "path": "webp/palt-innspill-23-7ec2f2b745-400w.webp",
+      "sha256": "117f16cd8b91f34e608b87c88810db2908d4d2e6b6427d161636d873ccfbc8cb",
+      "format": "WEBP",
+      "width": 400,
+      "height": 223,
+      "bytes": 22858
+    },
+    {
+      "path": "webp/palt-innspill-23-7ec2f2b745-800w.webp",
+      "sha256": "f97c315280c9188909aa1d638e16716b0171f30f5d10b4e87253320b1e1daa20",
+      "format": "WEBP",
+      "width": 800,
+      "height": 447,
+      "bytes": 68256
+    },
+    {
       "path": "webp/palt-innspill-24-f76d5667f7-1376w.webp",
       "sha256": "f88c48359971f5c6825a23908ed26388c34405f52adf0d6c6c787c54e579aa6a",
       "format": "WEBP",
@@ -2040,6 +2064,7 @@
     "https://lead.b-cdn.net/Nordreisa/innspill-20-a.jpg": "webp/palt-innspill-20-a-3102a04bcc-1600w.webp",
     "https://lead.b-cdn.net/Nordreisa/innspill-21-a.jpg": "webp/palt-innspill-21-a-a4d4625153-1600w.webp",
     "https://lead.b-cdn.net/Nordreisa/innspill-22-a.jpg": "webp/innspill-22-a.webp",
+    "https://lead.b-cdn.net/Nordreisa/innspill-23.jpg": "webp/palt-innspill-23-7ec2f2b745-1376w.webp",
     "https://lead.b-cdn.net/Nordreisa/innspill-24.jpg": "webp/palt-innspill-24-f76d5667f7-1376w.webp",
     "https://lead.b-cdn.net/Nordreisa/innspill-25-1.jpg": "webp/palt-innspill-25-1-fc107daa17-1600w.webp",
     "https://lead.b-cdn.net/Nordreisa/innspill-9.jpg": "webp/innspill-9.webp",
