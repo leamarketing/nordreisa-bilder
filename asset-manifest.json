@@ -1794,30 +1794,6 @@
       "bytes": 46612
     },
     {
-      "path": "webp/p11-naturarv-nord-fjord-uten-tekst.webp",
-      "sha256": "f4fa8af9be6b924ee0a3bea77cb67c957f88bb33d0db1e007d98e991499703cb",
-      "format": "WEBP",
-      "width": 1314,
-      "height": 398,
-      "bytes": 86978
-    },
-    {
-      "path": "webp/p11-naturarv-nord-fjord-uten-tekst-480w.webp",
-      "sha256": "825ece33a48042a0056d872153dd41622aa711a30bfcf1718fa58c620445624c",
-      "format": "WEBP",
-      "width": 480,
-      "height": 145,
-      "bytes": 15730
-    },
-    {
-      "path": "webp/p11-naturarv-nord-fjord-uten-tekst-960w.webp",
-      "sha256": "e590200f7146f7fd94a4a18af7ec46415e0ccb7af745a911f437cde1ea73cfbc",
-      "format": "WEBP",
-      "width": 960,
-      "height": 291,
-      "bytes": 54330
-    },
-    {
       "path": "webp/ap07-kvaennes-flyfoto-fase-1.webp",
       "sha256": "29bdeadfbfec828af937bd2e8d8027c0be0ad12f6396e80e6a264214e306ffb3",
       "format": "WEBP",
@@ -2048,6 +2024,30 @@
       "width": 960,
       "height": 602,
       "bytes": 80330
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet.webp",
+      "sha256": "8e3a6efe76b34235c4f6fb536431b27ee817954ce06cde97799f63bf7ce0555f",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 900,
+      "bytes": 165124
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet-480w.webp",
+      "sha256": "0288093a38e39f1a525f1e4527cc7e8b2f36e5a75ebfd26e361dcd7d0cb31ea2",
+      "format": "WEBP",
+      "width": 480,
+      "height": 270,
+      "bytes": 25012
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet-960w.webp",
+      "sha256": "058ada85a692aeb62f060c0fbd32eacb237b382d88c11b94027cf2e6b16ca732",
+      "format": "WEBP",
+      "width": 960,
+      "height": 540,
+      "bytes": 79076
     }
   ],
   "url_aliases": {
