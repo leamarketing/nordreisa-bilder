@@ -2048,6 +2048,22 @@
       "width": 960,
       "height": 540,
       "bytes": 79076
+    },
+    {
+      "path": "webp/p16-byggetrinn-1-domer-og-kjellere.webp",
+      "sha256": "2e28b1f2fc04b160b971560029136938b89cdaffe6b3bb0b88b9f39b24efff6a",
+      "format": "WEBP",
+      "width": 714,
+      "height": 647,
+      "bytes": 104342
+    },
+    {
+      "path": "webp/p16-byggetrinn-1-domer-og-kjellere-480w.webp",
+      "sha256": "d348ff71e38994fd4ee0aec1807126793c11c82aaa1290eb7a7d9f1cd8f880cd",
+      "format": "WEBP",
+      "width": 480,
+      "height": 435,
+      "bytes": 55806
     }
   ],
   "url_aliases": {
