@@ -2064,6 +2064,22 @@
       "width": 480,
       "height": 435,
       "bytes": 55806
+    },
+    {
+      "path": "webp/p16-byggetrinn-2-handel-og-logistikk.webp",
+      "sha256": "d1dbf3411648512e69d9f2ecbf40c9e8393c041d1ff1c772f59ddda288d60369",
+      "format": "WEBP",
+      "width": 871,
+      "height": 723,
+      "bytes": 146370
+    },
+    {
+      "path": "webp/p16-byggetrinn-2-handel-og-logistikk-480w.webp",
+      "sha256": "68d8a92009080c7f19e08faa8f07b15e4af7c4282fd7cd17dd7a9f83b30e10af",
+      "format": "WEBP",
+      "width": 480,
+      "height": 398,
+      "bytes": 58536
     }
   ],
   "url_aliases": {
