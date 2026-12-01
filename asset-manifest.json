@@ -1866,30 +1866,6 @@
       "bytes": 36144
     },
     {
-      "path": "webp/p17-nordkjosen-fjorden-foto.webp",
-      "sha256": "6a09d68db227c9addd12e6791bc27a1eb78c48b62268c2b923bd7faa6a51f9f9",
-      "format": "WEBP",
-      "width": 1600,
-      "height": 728,
-      "bytes": 106532
-    },
-    {
-      "path": "webp/p17-nordkjosen-fjorden-foto-480w.webp",
-      "sha256": "bf4f945d7e18e35322a08e7917a01ecc4a9dc6054fde137b06342f4c61120c60",
-      "format": "WEBP",
-      "width": 480,
-      "height": 218,
-      "bytes": 11736
-    },
-    {
-      "path": "webp/p17-nordkjosen-fjorden-foto-960w.webp",
-      "sha256": "019279c9a327ac268f270bf8527e6b38efabae56527795727795c9fe289a1ace",
-      "format": "WEBP",
-      "width": 960,
-      "height": 437,
-      "bytes": 41786
-    },
-    {
       "path": "webp/p20-nordlys-foto.webp",
       "sha256": "b796e26da3e5d6e20817054885f89369368530d08e07ed60bc2410643c1c58ec",
       "format": "WEBP",
