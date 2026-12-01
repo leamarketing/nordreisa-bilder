@@ -1866,46 +1866,6 @@
       "bytes": 36144
     },
     {
-      "path": "webp/p22-nordlys-vinter-foto.webp",
-      "sha256": "433e589a79f60dce898b2538c77b913d53ce6ddc824e48d31f6ba82da86a12f3",
-      "format": "WEBP",
-      "width": 1600,
-      "height": 728,
-      "bytes": 32604
-    },
-    {
-      "path": "webp/p22-nordlys-vinter-foto-480w.webp",
-      "sha256": "a9a8188e7d3591467c210ea3b2177cc9e110f04a3896891eec31ccbc40e82e9a",
-      "format": "WEBP",
-      "width": 480,
-      "height": 218,
-      "bytes": 6764
-    },
-    {
-      "path": "webp/p22-nordlys-vinter-foto-960w.webp",
-      "sha256": "a79d28e4272615c9e500fee83c8bcd0c5b4bb974bf0c8d47eb543c74d9dcd59e",
-      "format": "WEBP",
-      "width": 960,
-      "height": 437,
-      "bytes": 16968
-    },
-    {
-      "path": "webp/p24-veibakken-flyfoto.webp",
-      "sha256": "648ec91d6f417c070b2d3c16f70a55d4f990eb59d5c6cb666c31c64bcbdd242d",
-      "format": "WEBP",
-      "width": 940,
-      "height": 687,
-      "bytes": 127538
-    },
-    {
-      "path": "webp/p24-veibakken-flyfoto-480w.webp",
-      "sha256": "75fb9a97373d34fcc24a7bb38efc8130097648a371adac4dd8e89877bda1bb37",
-      "format": "WEBP",
-      "width": 480,
-      "height": 351,
-      "bytes": 49656
-    },
-    {
       "path": "webp/ap07-kvaennes-flyfoto-fra-e6.webp",
       "sha256": "1ab034664d90a3422ec8d27b2a6e759eda9836a30e765ab773c7550383dc78b2",
       "format": "WEBP",
