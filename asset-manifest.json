@@ -1866,30 +1866,6 @@
       "bytes": 36144
     },
     {
-      "path": "webp/p21-regnbue-over-fjorden-foto.webp",
-      "sha256": "a783360e675b24020c8d15b7820cc7383967378225d04d6e4646d2ef48ce919a",
-      "format": "WEBP",
-      "width": 1600,
-      "height": 728,
-      "bytes": 35482
-    },
-    {
-      "path": "webp/p21-regnbue-over-fjorden-foto-480w.webp",
-      "sha256": "07da6b1aa1502b022bb983e7dd0e01fbedfe94262e97d6841c6360cd68cec23b",
-      "format": "WEBP",
-      "width": 480,
-      "height": 218,
-      "bytes": 4752
-    },
-    {
-      "path": "webp/p21-regnbue-over-fjorden-foto-960w.webp",
-      "sha256": "d981ad50e8b6ee1ef79ebe8e56bff83a066923513c9dc2dc1f7a0c14f5883e06",
-      "format": "WEBP",
-      "width": 960,
-      "height": 437,
-      "bytes": 16156
-    },
-    {
       "path": "webp/p22-nordlys-vinter-foto.webp",
       "sha256": "433e589a79f60dce898b2538c77b913d53ce6ddc824e48d31f6ba82da86a12f3",
       "format": "WEBP",
