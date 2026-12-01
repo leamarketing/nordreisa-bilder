@@ -1866,30 +1866,6 @@
       "bytes": 36144
     },
     {
-      "path": "webp/p20-nordlys-foto.webp",
-      "sha256": "b796e26da3e5d6e20817054885f89369368530d08e07ed60bc2410643c1c58ec",
-      "format": "WEBP",
-      "width": 1600,
-      "height": 728,
-      "bytes": 12608
-    },
-    {
-      "path": "webp/p20-nordlys-foto-480w.webp",
-      "sha256": "c7ac520ca8028e988964d50039a26726c4dc41976477c97ffb7ccf57fd97df3f",
-      "format": "WEBP",
-      "width": 480,
-      "height": 218,
-      "bytes": 3016
-    },
-    {
-      "path": "webp/p20-nordlys-foto-960w.webp",
-      "sha256": "c49d6154ee5457ef667b60962e535dbcffdc37ecc1cf6bc76ab59e07245ef50b",
-      "format": "WEBP",
-      "width": 960,
-      "height": 437,
-      "bytes": 6688
-    },
-    {
       "path": "webp/p21-regnbue-over-fjorden-foto.webp",
       "sha256": "a783360e675b24020c8d15b7820cc7383967378225d04d6e4646d2ef48ce919a",
       "format": "WEBP",
