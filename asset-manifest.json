@@ -1696,6 +1696,278 @@
       "width": 1536,
       "height": 1024,
       "bytes": 343752
+    },
+    {
+      "path": "webp/p05-rovdas-8-minihus-fire-tomter.webp",
+      "sha256": "e21c64d820c6a11c6fba54ce75f2dae789664b4681a48e66c98371af7a27b659",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 900,
+      "bytes": 354462
+    },
+    {
+      "path": "webp/p05-rovdas-8-minihus-fire-tomter-480w.webp",
+      "sha256": "bf1eb26d55547ac454b5b0181d5943107504ca79302e128d6cb8323e078adf38",
+      "format": "WEBP",
+      "width": 480,
+      "height": 270,
+      "bytes": 36802
+    },
+    {
+      "path": "webp/p05-rovdas-8-minihus-fire-tomter-960w.webp",
+      "sha256": "bd82246a7c394b51b0e2267976ee43f58516a32ea26d3aabaab33715a226b237",
+      "format": "WEBP",
+      "width": 960,
+      "height": 540,
+      "bytes": 147988
+    },
+    {
+      "path": "webp/p05-rovdas-to-etasjer-en-tomt.webp",
+      "sha256": "fd3e69654e414a01531af65c542017c722cfc531027ca0449362f0aaf0a43141",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 819,
+      "bytes": 377100
+    },
+    {
+      "path": "webp/p05-rovdas-to-etasjer-en-tomt-480w.webp",
+      "sha256": "3b1b9d4593ce932345b3d7309d042d3405cada532e1fbf4988976330c84287aa",
+      "format": "WEBP",
+      "width": 480,
+      "height": 246,
+      "bytes": 39196
+    },
+    {
+      "path": "webp/p05-rovdas-to-etasjer-en-tomt-960w.webp",
+      "sha256": "55c0b140f1fcdde6d3bafe81a6eeb4cd19d57b216e5481f3715ac22c6e719187",
+      "format": "WEBP",
+      "width": 960,
+      "height": 491,
+      "bytes": 152352
+    },
+    {
+      "path": "webp/p06-veibakken-boliger-to-etasjer.webp",
+      "sha256": "c153dbf9455d3595219472ccc0bffe40cb4cacd8a331449fc04ca3afeae64688",
+      "format": "WEBP",
+      "width": 1225,
+      "height": 579,
+      "bytes": 162028
+    },
+    {
+      "path": "webp/p06-veibakken-boliger-to-etasjer-480w.webp",
+      "sha256": "4327d6ef48979176366f4541ec9d27fa3e0a65cdff905d44d91362486011b136",
+      "format": "WEBP",
+      "width": 480,
+      "height": 227,
+      "bytes": 37218
+    },
+    {
+      "path": "webp/p06-veibakken-boliger-to-etasjer-960w.webp",
+      "sha256": "2649d25a382d0647febe7fb894ad2c427ccbf778cea03342fc0d08ff2d99f4a6",
+      "format": "WEBP",
+      "width": 960,
+      "height": 454,
+      "bytes": 118272
+    },
+    {
+      "path": "webp/p06-veibakken-kart-12-1.webp",
+      "sha256": "5eb9f51b85cc084e37feba7309ad70afed2ce0248638f9f04ea68d62a1a55e6d",
+      "format": "WEBP",
+      "width": 1180,
+      "height": 769,
+      "bytes": 59844
+    },
+    {
+      "path": "webp/p06-veibakken-kart-12-1-480w.webp",
+      "sha256": "9381c972cf0fed9081c941d95c877efd84c7e36caa5a7145ad0f70fc2179ee9c",
+      "format": "WEBP",
+      "width": 480,
+      "height": 313,
+      "bytes": 17742
+    },
+    {
+      "path": "webp/p06-veibakken-kart-12-1-960w.webp",
+      "sha256": "ce13a073f9c5bedaad8f294c58b83e5d7dc34bf7e3abc8f35baed22032931c46",
+      "format": "WEBP",
+      "width": 960,
+      "height": 626,
+      "bytes": 46612
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fase-1.webp",
+      "sha256": "29bdeadfbfec828af937bd2e8d8027c0be0ad12f6396e80e6a264214e306ffb3",
+      "format": "WEBP",
+      "width": 1543,
+      "height": 660,
+      "bytes": 201158
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fase-1-480w.webp",
+      "sha256": "88812a65ee69effd58c07098619e9bd6832f486ff9737e3335f47387935ade37",
+      "format": "WEBP",
+      "width": 480,
+      "height": 205,
+      "bytes": 24378
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fase-1-960w.webp",
+      "sha256": "c7e559ea7043e13a9fec132406c11c0f67b13abb8584cd365e4b5f97befe8425",
+      "format": "WEBP",
+      "width": 960,
+      "height": 411,
+      "bytes": 94902
+    },
+    {
+      "path": "webp/ap07-kvaennes-oversikt-flyfoto.webp",
+      "sha256": "483c1953e57c73b8b70b2b5a655ef6b25df79c058167ab4981bc58f1245c4add",
+      "format": "WEBP",
+      "width": 1357,
+      "height": 696,
+      "bytes": 171694
+    },
+    {
+      "path": "webp/ap07-kvaennes-oversikt-flyfoto-480w.webp",
+      "sha256": "70e5f15e24e9d3a3de68a4a16ddf85adf810c3d0b40eadf363e391f3fe4f6d9d",
+      "format": "WEBP",
+      "width": 480,
+      "height": 246,
+      "bytes": 22638
+    },
+    {
+      "path": "webp/ap07-kvaennes-oversikt-flyfoto-960w.webp",
+      "sha256": "cfe336bd828876891be20ec41fea34ccfc5264ce3f72158f7959f539bb6b6222",
+      "format": "WEBP",
+      "width": 960,
+      "height": 492,
+      "bytes": 83724
+    },
+    {
+      "path": "webp/p12-nordkjosen-havna-foto.webp",
+      "sha256": "36ab2e4fa0f36471f7d3d01729ec332b32381f5ea83a2aaa84b98186a0c8ef4e",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 728,
+      "bytes": 110076
+    },
+    {
+      "path": "webp/p12-nordkjosen-havna-foto-480w.webp",
+      "sha256": "3ccdc33aaca4ed71ba9868bdab3d202f64a4fee0f51b120d334c9138f2b393f6",
+      "format": "WEBP",
+      "width": 480,
+      "height": 218,
+      "bytes": 10076
+    },
+    {
+      "path": "webp/p12-nordkjosen-havna-foto-960w.webp",
+      "sha256": "ee1d57910dcdb4f9b067cc46e9f0744480c6b93db671ed620bc9d61edfc2be28",
+      "format": "WEBP",
+      "width": 960,
+      "height": 437,
+      "bytes": 36144
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fra-e6.webp",
+      "sha256": "1ab034664d90a3422ec8d27b2a6e759eda9836a30e765ab773c7550383dc78b2",
+      "format": "WEBP",
+      "width": 1476,
+      "height": 771,
+      "bytes": 219298
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fra-e6-480w.webp",
+      "sha256": "729f9e553b8195f90a7323b25b4c47483ca641a1abeabe1bed310a13027e2789",
+      "format": "WEBP",
+      "width": 480,
+      "height": 251,
+      "bytes": 28502
+    },
+    {
+      "path": "webp/ap07-kvaennes-flyfoto-fra-e6-960w.webp",
+      "sha256": "a636ce9af58a485ac2d1734ca3d836c75bab7a655f0b9452490a600c0b7b7749",
+      "format": "WEBP",
+      "width": 960,
+      "height": 501,
+      "bytes": 98442
+    },
+    {
+      "path": "webp/ap07-kvaennes-turomraadet-flyfoto.webp",
+      "sha256": "038e18c6e8c0e1f45ed0f17f3c55e87372b80bb51d269ed0c89c39aaaf009253",
+      "format": "WEBP",
+      "width": 1315,
+      "height": 825,
+      "bytes": 131060
+    },
+    {
+      "path": "webp/ap07-kvaennes-turomraadet-flyfoto-480w.webp",
+      "sha256": "2b301c13d9462cc8eb972769b0a30508290d78b14b1f9690e9a124ceb2a73dac",
+      "format": "WEBP",
+      "width": 480,
+      "height": 301,
+      "bytes": 22740
+    },
+    {
+      "path": "webp/ap07-kvaennes-turomraadet-flyfoto-960w.webp",
+      "sha256": "8a035b7ed8bea9c62d02505d5220a768d34afed48b3fead1acfe7cd1c4785e8d",
+      "format": "WEBP",
+      "width": 960,
+      "height": 602,
+      "bytes": 80330
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet.webp",
+      "sha256": "8e3a6efe76b34235c4f6fb536431b27ee817954ce06cde97799f63bf7ce0555f",
+      "format": "WEBP",
+      "width": 1600,
+      "height": 900,
+      "bytes": 165124
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet-480w.webp",
+      "sha256": "0288093a38e39f1a525f1e4527cc7e8b2f36e5a75ebfd26e361dcd7d0cb31ea2",
+      "format": "WEBP",
+      "width": 480,
+      "height": 270,
+      "bytes": 25012
+    },
+    {
+      "path": "webp/p11-utsikt-reisadalen-fra-nordkjosfjellet-960w.webp",
+      "sha256": "058ada85a692aeb62f060c0fbd32eacb237b382d88c11b94027cf2e6b16ca732",
+      "format": "WEBP",
+      "width": 960,
+      "height": 540,
+      "bytes": 79076
+    },
+    {
+      "path": "webp/p16-byggetrinn-1-domer-og-kjellere.webp",
+      "sha256": "2e28b1f2fc04b160b971560029136938b89cdaffe6b3bb0b88b9f39b24efff6a",
+      "format": "WEBP",
+      "width": 714,
+      "height": 647,
+      "bytes": 104342
+    },
+    {
+      "path": "webp/p16-byggetrinn-1-domer-og-kjellere-480w.webp",
+      "sha256": "d348ff71e38994fd4ee0aec1807126793c11c82aaa1290eb7a7d9f1cd8f880cd",
+      "format": "WEBP",
+      "width": 480,
+      "height": 435,
+      "bytes": 55806
+    },
+    {
+      "path": "webp/p16-byggetrinn-2-handel-og-logistikk.webp",
+      "sha256": "d1dbf3411648512e69d9f2ecbf40c9e8393c041d1ff1c772f59ddda288d60369",
+      "format": "WEBP",
+      "width": 871,
+      "height": 723,
+      "bytes": 146370
+    },
+    {
+      "path": "webp/p16-byggetrinn-2-handel-og-logistikk-480w.webp",
+      "sha256": "68d8a92009080c7f19e08faa8f07b15e4af7c4282fd7cd17dd7a9f83b30e10af",
+      "format": "WEBP",
+      "width": 480,
+      "height": 398,
+      "bytes": 58536
     }
   ],
   "url_aliases": {
